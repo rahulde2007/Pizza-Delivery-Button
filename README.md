@@ -4,13 +4,11 @@
   <strong>An interactive pizza delivery button with a polished, GSAP-powered tracking animation.</strong>
 </p>
 
-<p align="center">
  [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=white)](https://gsap.com/)
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-</p>
 
 <div align="center">
 
@@ -140,9 +138,7 @@ The complete sequence is controlled by one GSAP timeline in `script.js`. CSS sup
 
 <h2 align="center">License</h2>
 
-<p align="center">
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-</p>
 
 <p align="center">
 Pizza Delivery Button is open source and can be used, modified, and distributed under the terms of the <a href="LICENSE">MIT License</a>.
