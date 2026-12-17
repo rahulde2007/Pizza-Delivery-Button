@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Delivery Button | @rahulde2007</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<button class="order" aria-label="Place order">
+
+  <!-- Idle -->
+  <span class="idle">
+    <span class="idle-label">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      Place order
+    </span>
+    <span class="price">₹499</span>
+  </span>
+
+  <!-- Tracking card -->
+  <span class="card">
+    <span class="head">
+      <span class="title">Order confirmed</span>
+      <span class="eta">25 min</span>
+      <span class="meta">Margherita, large · Order 4821</span>
+    </span>
+
+    <svg class="scene" viewBox="0 0 400 120" aria-hidden="true">
+      <rect width="400" height="120" fill="#151412"/>
+
+      <!-- world: everything the camera pans past -->
+      <g class="world">
+        <!-- street lamp -->
+        <g class="lamp">
+          <rect x="64" y="34" width="2" height="66" fill="#2a2723"/>
+          <path d="M65 35 C65 30 68 28 73 28 L78 28" fill="none" stroke="#2a2723" stroke-width="2"/>
+          <rect x="74" y="27" width="10" height="4" rx="2" fill="#2a2723"/>
+          <rect x="76" y="31" width="6" height="1.5" rx=".75" fill="#efe9de" opacity=".7"/>
+        </g>
+
+        <!-- pizzeria -->
+        <g class="shop">
+          <rect x="236" y="30" width="164" height="70" fill="#1f1d1a"/>
+          <path d="M232 30 H400 V38 H232 Z" fill="#2c2925"/>
+          <path d="M232 38 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 q7 8 14 0 V38 Z" fill="#2c2925"/>
+          <rect x="252" y="12" width="64" height="14" rx="3" fill="#1f1d1a" stroke="#efe9de" stroke-opacity=".1"/>
+          <text x="284" y="22" text-anchor="middle" class="sign">Pizzeria</text>
+          <rect x="248" y="56" width="52" height="30" rx="3" fill="#2a2620"/>
+          <rect x="248" y="56" width="52" height="30" rx="3" fill="#efe9de" opacity=".05"/>
+          <rect class="window-light" x="248" y="56" width="52" height="30" rx="3" fill="#f3e6c8" opacity="0"/>
+          <rect x="248" y="78" width="52" height="8" fill="#1f1d1a"/>
+          <rect x="320" y="56" width="24" height="44" rx="2" fill="#2a2620"/>
+          <rect class="door-light" x="320" y="56" width="24" height="44" rx="2" fill="#f3e6c8" opacity="0"/>
+          <rect class="door" x="320" y="56" width="24" height="44" rx="2" fill="#2c2925"/>
+          <circle class="knob" cx="339" cy="80" r="1.2" fill="#85807a"/>
+        </g>
+
+        <!-- further down the street (seen while the camera pans) -->
+        <g>
+          <rect x="412" y="48" width="56" height="52" fill="#1c1a17"/>
+          <rect x="422" y="58" width="10" height="12" rx="1.5" fill="#f3e6c8" opacity=".1"/>
+          <rect x="446" y="58" width="10" height="12" rx="1.5" fill="#2a2723"/>
+          <rect x="422" y="78" width="10" height="12" rx="1.5" fill="#2a2723"/>
+          <rect x="446" y="78" width="10" height="12" rx="1.5" fill="#f3e6c8" opacity=".1"/>
+          <rect x="476" y="64" width="44" height="36" fill="#1a1816"/>
+          <rect x="548" y="34" width="2" height="66" fill="#2a2723"/>
+          <path d="M549 35 C549 30 552 28 557 28 L562 28" fill="none" stroke="#2a2723" stroke-width="2"/>
+          <rect x="558" y="27" width="10" height="4" rx="2" fill="#2a2723"/>
+          <rect x="560" y="31" width="6" height="1.5" rx=".75" fill="#efe9de" opacity=".7"/>
+          <path d="M600 100 V60 L636 40 L672 60 V100 Z" fill="#1f1d1a"/>
+          <rect x="614" y="68" width="14" height="14" rx="2" fill="#f3e6c8" opacity=".14"/>
+          <rect x="644" y="74" width="14" height="26" rx="2" fill="#2c2925"/>
+          <rect x="700" y="56" width="70" height="44" fill="#1c1a17"/>
+          <rect x="712" y="66" width="12" height="10" rx="1.5" fill="#2a2723"/>
+          <rect x="738" y="66" width="12" height="10" rx="1.5" fill="#f3e6c8" opacity=".1"/>
+        </g>
+
+        <!-- ground -->
+        <rect x="0" y="100" width="800" height="20" fill="#1a1917"/>
+        <rect x="0" y="100" width="800" height="1" fill="#efe9de" opacity=".08"/>
+        <g fill="#efe9de" opacity=".06">
+          <rect x="10" y="110" width="16" height="2" rx="1"/><rect x="58" y="110" width="16" height="2" rx="1"/>
+          <rect x="106" y="110" width="16" height="2" rx="1"/><rect x="154" y="110" width="16" height="2" rx="1"/>
+          <rect x="202" y="110" width="16" height="2" rx="1"/><rect x="250" y="110" width="16" height="2" rx="1"/>
+          <rect x="298" y="110" width="16" height="2" rx="1"/><rect x="346" y="110" width="16" height="2" rx="1"/>
+          <rect x="394" y="110" width="16" height="2" rx="1"/><rect x="442" y="110" width="16" height="2" rx="1"/>
+          <rect x="490" y="110" width="16" height="2" rx="1"/><rect x="538" y="110" width="16" height="2" rx="1"/>
+          <rect x="586" y="110" width="16" height="2" rx="1"/><rect x="634" y="110" width="16" height="2" rx="1"/>
+          <rect x="682" y="110" width="16" height="2" rx="1"/><rect x="730" y="110" width="16" height="2" rx="1"/>
+          <rect x="778" y="110" width="16" height="2" rx="1"/>
+        </g>
+      </g>
+
+      <!-- pizza box: drawn behind the scooter so it drops into the carrier -->
+      <g class="pizza">
+        <g class="steam" fill="none" stroke="#efe9de" stroke-width="1.2" stroke-linecap="round" opacity=".5">
+          <path d="M-4 -6 c-2 -3 2 -5 0 -8"/>
+          <path d="M3 -6 c-2 -3 2 -5 0 -8"/>
+        </g>
+        <rect x="-12" y="-3.5" width="24" height="7" rx="1" fill="#C9AE84"/>
+        <rect x="-12" y="-3.5" width="24" height="2.4" rx="1" fill="#DCC6A1"/>
+      </g>
+
+      <!-- scooter -->
+      <g class="scooter">
+        <g transform="scale(.9)">
+          <ellipse cx="66" cy="97" rx="50" ry="2.5" fill="#000" opacity=".3"/>
+          <g class="puffs" fill="#85807a">
+            <circle cx="4" cy="81" r="3"/><circle cx="4" cy="81" r="3"/><circle cx="4" cy="81" r="3"/><circle cx="4" cy="81" r="3"/>
+          </g>
+          <g class="bike">
+            <rect x="2" y="79.5" width="16" height="3" rx="1.5" fill="#36332e"/>
+            <!-- carrier box -->
+            <path d="M22 50 V55 H36" fill="none" stroke="#2a2723" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="4" y="22" width="38" height="29" rx="3" fill="#5DA86A"/>
+            <rect x="4" y="22" width="6" height="29" rx="3" fill="#467F50"/>
+            <rect x="10" y="34" width="32" height="2" fill="#467F50"/>
+            <rect class="lid" x="3" y="17" width="40" height="6" rx="2" fill="#4F9159"/>
+
+            <!-- rider leg -->
+            <path d="M48 49 L68 53 L70 68" fill="none" stroke="#2e2b27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M65 67 H77 C79 70 77 72.5 74 72.5 H65 Z" fill="#0f0e0d"/>
+
+            <!-- scooter body -->
+            <path d="M12 78 C10 62 20 54 36 53 H62 C66 60 64 70 58 76 C50 80 24 82 12 78 Z" fill="#4a4640"/>
+            <path d="M32 53 C32 48.5 36 47 44 47 H60 C64 47 65 50 64 53 Z" fill="#1f1d1a"/>
+            <rect x="58" y="72" width="32" height="6" rx="3" fill="#36332e"/>
+            <path d="M92 77 C94 70.5 99 68.5 104 68.5 C110 68.5 114 71.5 115 77" fill="none" stroke="#4a4640" stroke-width="4" stroke-linecap="round"/>
+            <path d="M86 78 C86 62 92 46 101 40 L106 43 C100 52 98 64 99 78 Z" fill="#4a4640"/>
+            <line x1="102" y1="42" x2="104" y2="30" stroke="#2a2723" stroke-width="4" stroke-linecap="round"/>
+            <path d="M96 30.5 L111 28.5" stroke="#2a2723" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="107" cy="40.5" r="2.4" fill="#efe9de"/>
+
+            <!-- rider -->
+            <path d="M46 51 C43 41 47 31 56 26 L63 30 C59 36 57 44 57 51 Z" fill="#6b655c"/>
+            <path d="M59 30 L75 38 L97 30.5" fill="none" stroke="#6b655c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="97" cy="30.5" r="3" fill="#0f0e0d"/>
+            <g class="head">
+              <circle cx="60" cy="17" r="10.5" fill="#efe9de"/>
+              <path d="M62 12.5 C66.5 11.5 70.5 12.5 70.8 15.5 C70.5 20.5 66.5 22.5 62 21.5 Z" fill="#1f1d1a"/>
+            </g>
+          </g>
+
+          <!-- wheels stay on the ground while the body moves on its suspension -->
+            <g class="wheel">
+              <circle cx="30" cy="84" r="12" fill="#2a2723"/>
+              <circle cx="30" cy="84" r="6" fill="#5d5850"/>
+              <path d="M30 78.5 V89.5 M24.5 84 H35.5" stroke="#2a2723" stroke-width="1.5"/>
+            </g>
+            <g class="wheel">
+              <circle cx="104" cy="84" r="12" fill="#2a2723"/>
+              <circle cx="104" cy="84" r="6" fill="#5d5850"/>
+              <path d="M104 78.5 V89.5 M98.5 84 H109.5" stroke="#2a2723" stroke-width="1.5"/>
+            </g>
+        </g>
+      </g>
+    </svg>
+
+    <!-- Route: the signature detail -->
+    <span class="route">
+      <span class="rail"><i class="fill"></i><i class="marker"></i></span>
+      <span class="stop s1"><b></b>Confirmed</span>
+      <span class="stop s2"><b></b>Picked up</span>
+      <span class="stop s3"><b></b>On the way</span>
+    </span>
+  </span>
+
+  <!-- Success -->
+  <span class="done">
+    <span class="check"><i class="ring"></i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+    <span class="done-text">
+      <span class="done-title">Order on the way</span>
+      <span class="done-meta">Arrives in about 25 min</span>
+    </span>
+  </span>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

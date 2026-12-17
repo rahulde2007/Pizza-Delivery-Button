@@ -1,0 +1,288 @@
+/* ==========================================================
+   Pizza Delivery Button | @rahulde2007
+   ========================================================== */
+
+:root {
+  --page: #12110f;
+  --card: #1c1a18;
+  --rail: #2c2925;
+  --cream: #efe9de;
+  --cream-hover: #f7f2e9;
+  --ink: #1f1b16;
+  --text-2: #aaa398;
+  --text-3: #8a847a;
+  --accent: #5DA86A;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--page);
+  font-family: "DM Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Button shell ---------- */
+.order {
+  position: relative;
+  width: 320px;
+  height: 64px;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  font: inherit;
+  color: var(--ink);
+  background-color: var(--cream);
+  box-shadow: 0 0 0 1px rgba(239, 233, 222, 0);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* CSS transitions only while idle, so they never fight the GSAP timeline */
+.order.is-idle {
+  transition: background-color 160ms var(--ease), transform 160ms var(--ease);
+}
+
+.order.is-idle:hover  { background-color: var(--cream-hover); }
+.order.is-idle:active { transform: scale(0.98); }
+
+.order:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* ---------- 1. Idle ---------- */
+.idle {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.idle-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.price {
+  padding-left: 16px;
+  border-left: 1px solid rgba(31, 27, 22, 0.16);
+  font-family: "DM Mono", monospace;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 2. Tracking card ---------- */
+.card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 440px;
+  height: 268px;
+  margin-left: -220px;
+  padding: 20px;
+  text-align: left;
+  color: var(--cream);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 4px;
+  height: 44px;
+}
+
+.title {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  will-change: transform, filter, opacity;
+}
+
+.eta {
+  font-family: "DM Mono", monospace;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.meta {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-3);
+}
+
+/* Street scene (SVG) */
+.scene {
+  display: block;
+  width: 400px;
+  height: 120px;
+  margin-top: 16px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px rgba(239, 233, 222, 0.06);
+}
+
+.scene .sign {
+  font: 500 8px "DM Sans", sans-serif;
+  fill: var(--text-2);
+}
+
+.scene .puffs circle,
+.scene .steam path {
+  opacity: 0;
+}
+
+/* Route: Confirmed > Picked up > On the way */
+.route {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: 32px;
+  margin-top: 20px;
+}
+
+.rail {
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  right: 4px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--rail);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  border-radius: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.marker {
+  position: absolute;
+  top: -5px;
+  left: -6px;
+  z-index: 2;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: 0 0 0 3px var(--card);
+  opacity: 0;
+}
+
+.stop {
+  position: relative;
+  padding-top: 16px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--text-3);
+}
+
+.stop b {
+  position: absolute;
+  top: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--rail);
+  box-shadow: 0 0 0 3px var(--card);
+}
+
+.s1 b { left: 0; }
+.s2   { text-align: center; }
+.s2 b { left: 50%; margin-left: -4px; }
+.s3   { text-align: right; }
+.s3 b { right: 0; }
+
+/* ---------- 3. Done ---------- */
+.done {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  text-align: left;
+  color: var(--cream);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.check {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(93, 168, 106, 0.14);
+}
+
+.check .ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  opacity: 0;
+}
+
+.check svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 24;
+  stroke-dashoffset: 24;
+}
+
+.done-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.done-title {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.done-meta {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-3);
+}
